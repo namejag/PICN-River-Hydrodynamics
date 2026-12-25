@@ -1,0 +1,6 @@
+numpy
+pandas
+scipy
+scikit-learn
+openpyxl
+torch==1.13.1
